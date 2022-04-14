@@ -1,5 +1,3 @@
 # FCC: Personal Portfolio
 
-A Pen created on CodePen.io. Original URL: [https://codepen.io/Kwanda9700gmailcom/pen/XWVjJJa](https://codepen.io/Kwanda9700gmailcom/pen/XWVjJJa).
-
-
+To see this a live deploy of this project visit, https://cyf-kwandasilekwa-homepage.netlify.app/#
