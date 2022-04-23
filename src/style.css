@@ -5,8 +5,8 @@
    ===================
 */
 @import url("https://fonts.googleapis.com/css?family=Poppins:200i,400&display=swap");
-@import url("https://use.fontawesome.com/releases/v5.8.2/css/all.css");
 @import url("https://fonts.googleapis.com/css?family=Raleway:700&display=swap");
+@import url("https://use.fontawesome.com/releases/v5.8.2/css/all.css");
 @import url("https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css");
 
 :root {
@@ -26,10 +26,6 @@ body {
   text-align: center;
 }
 
-.btn-group button {
-  float: left;
-}
-
 img {
   width: 100%;
   height: auto;
@@ -41,13 +37,7 @@ img {
   margin: auto;
   overflow: hidden;
 }
-h1,
-h2,
-h3,
-h4,
-h5 {
-  font-family: "Raleway", sans-serif;
-}
+
 .btn {
   text-decoration: none;
   font-size: 1.3rem;
@@ -58,7 +48,7 @@ h5 {
   display: inline-block;
   padding: 0.6rem 1.5rem;
   border-radius: 3px;
-  background-color: var(--primary-color);
+  background-color: #20b2aa;
   transition: all 0.5s ease-in-out;
 }
 
@@ -74,7 +64,7 @@ h5 {
 #navbar {
   background-color: var(--primary-color);
   color: #fff;
-  padding: 0rem 3rem;
+  /*   padding: 0rem 3rem; */
   display: flex;
   justify-content: flex-end;
   position: fixed;
@@ -106,9 +96,6 @@ h5 {
   justify-content: center;
   align-items: center;
 }
-#about .container p {
-  font-size: 1.5rem;
-}
 
 #title {
   color: #fff;
@@ -124,9 +111,9 @@ h5 {
   font-weight: 100;
 }
 
-/* #caption {
+#caption {
   color: rgb(240, 248, 255);
-} */
+}
 
 #projects {
   text-align: center;
@@ -142,13 +129,17 @@ h5 {
   grid-column-gap: 2rem;
   margin-top: 2rem;
 }
+h1,
+h2 {
+  font-family: "Raleway", sans-serif;
+}
 
-#projects .project-tile h2 {
+#projects .container > h1 {
   font-size: 2.6rem;
-  color: rgb(240, 248, 255);
-  /*   color: #000; */
+  color: #fff;
   font-weight: bolder;
-  /*   text-transform: capitalize; */
+  font-family: "Raleway", sans-serif;
+  text-transform: capitalize;
   margin-bottom: 0.6rem;
   line-height: 1.2;
 }
@@ -207,22 +198,19 @@ h5 {
   height: 100%;
 }
 
-#contact .container h2 {
+#contact .container h1 {
   font-size: 3.4rem;
   font-weight: bolder;
   padding-bottom: 0.1rem;
+  font-family: "Raleway", sans-serif;
   line-height: 1.2;
   margin-bottom: 1rem;
 }
 
 #contact .container p {
-  font-size: 2.4rem;
+  font-size: 1rem;
   font-weight: 700;
   margin-bottom: 3rem;
-}
-
-#contact .container .social > div h2 {
-  font-size: 2.5rem;
 }
 
 #contact .container .social > div a {
@@ -291,14 +279,9 @@ h5 {
   }
 }
 
-/* don't edit this */
-.jest-lite-report__status--pass {
-  background: var(--color-pass);
+.btn-group button {
+  float: left;
 }
-.jest-lite-report__errors {
-  display: none;
-}
-
 /* don't edit this */
 .jest-lite-report__status--pass {
   background: var(--color-pass);
