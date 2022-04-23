@@ -67,7 +67,10 @@ test("There are at least 500 words on the page", () => {
 const console = document.getElementById("tests");
 prettify.toHTML(run(), console);
 
-/////////////////////////////////////////////////////////////////
+// document.getElementById("imageblock").addEventListener("click", (event) => {
+//   event.target.style.backgroundColor = "#ffffff";
+//   event.target.setAttribute("src", "https://i.ibb.co/4MpJshy/IMG-20210406-152103-13.jpg");
+// });
 function afterClick() {
   var image = document.getElementById("myProPic");
   if (image.src.match("https://i.ibb.co/qmdPStW/IMG-20210406-152103-2.jpg")) {
