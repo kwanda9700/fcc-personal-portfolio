@@ -66,3 +66,32 @@ test("There are at least 500 words on the page", () => {
 
 const console = document.getElementById("tests");
 prettify.toHTML(run(), console);
+
+/////////////////////////////////////////////////////////////////
+function afterClick() {
+  var image = document.getElementById("myProPic");
+  if (image.src.match("https://i.ibb.co/qmdPStW/IMG-20210406-152103-2.jpg")) {
+    image.src = "https://i.ibb.co/jGDHVnK/IMG-20210406-152103-13.jpg";
+  } else {
+    image.src = "https://i.ibb.co/qmdPStW/IMG-20210406-152103-2.jpg";
+  }
+}
+
+function getNumberOrString(value) {
+  // Convert a string value to a number if possible
+  let number_value = Number(value);
+  if (Number.isNaN(number_value)) {
+    return value;
+  } else {
+    return number_value;
+  }
+}
+
+// var msg = document.getElementById("text2").innerHTML;
+var msg =
+  "Hey I am an aspiring software developer! I'm interested in a career in technology because it's an opportunity to combine my analytical skills with my creative abilities. As a software engineer, I believe that technology represents unlimited possibilities, especially in the data analytics industry. I find working in technology to be a rewarding career that allows me to learn new skills every day and use them to create unique games that transport users to distant worlds. Ultimately, I plan to become a data analyst, and this position can help me develop the skills for that position. I've been interested in data analytics since my earliest programming experiences, but I really discovered my passion for it when I took part in a python boot camp last year. After learning key skills in data analytics, we were able to interpret and analyse real world data using analytic tools like python, powerbi, jupyter notebook, etc. Seeing how every piece of raw data works together to create an interpretable and meaningful patterns in data was an exciting experience, and I plan to bring my skills with.";
+document.getElementById("speakButton").addEventListener("click", (event) => {
+  window.speechSynthesis.speak(
+    new SpeechSynthesisUtterance(getNumberOrString(msg))
+  );
+});
