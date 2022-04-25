@@ -104,7 +104,7 @@ function afterClick() {
 
 function changebackground() {
     var bgColor = document.getElementById("about");
-    alert(document.getElementById("about").style.backgroundColor);
+    // alert(document.getElementById("about").style.backgroundColor);
     if (bgColor.style.background == "") {
         bgColor.style.backgroundColor = "salmon";
     } else {
