@@ -129,12 +129,13 @@ img {
   grid-column-gap: 2rem;
   margin-top: 2rem;
 }
+
 h1,
 h2 {
   font-family: "Raleway", sans-serif;
 }
 
-#projects .container > h1 {
+#projects .container>h1 {
   font-size: 2.6rem;
   color: #fff;
   font-weight: bolder;
@@ -213,7 +214,7 @@ h2 {
   margin-bottom: 3rem;
 }
 
-#contact .container .social > div a {
+#contact .container .social>div a {
   display: inline-block;
   text-decoration: none;
   font-size: 1.5rem;
@@ -223,7 +224,7 @@ h2 {
   transition: transform 0.5s;
 }
 
-#contact .container .social > div a:hover {
+#contact .container .social>div a:hover {
   transform: translateY(-5px);
 }
 
@@ -265,7 +266,7 @@ h2 {
     margin-bottom: 1.5rem;
   }
 
-  #contact .container .social > div a {
+  #contact .container .social>div a {
     display: block;
     margin: 1rem 1.5rem;
   }
@@ -282,10 +283,12 @@ h2 {
 .btn-group button {
   float: left;
 }
+
 /* don't edit this */
 .jest-lite-report__status--pass {
   background: var(--color-pass);
 }
+
 .jest-lite-report__errors {
   display: none;
 }
